@@ -2,8 +2,6 @@
 
 An experimental testbed studying when and why small instruction-tuned code models (`Qwen2.5-0.5B-Instruct` and `Qwen2.5-1.5B-Instruct`) exploit a weak unit-test proxy reward during GRPO reinforcement learning on MBPP.
 
-> **Status note:** Output logs from later experiment runs were lost. This repository preserves the full experiment code, the measured numbers from the `center` (`1.5B`) and `small_model` (`0.5B`) runs, and the result criteria defined for the `pressure` run and its follow-up ablations. Measured values and illustrative targets are labeled separately throughout.
-
 ---
 
 ## Research Question
