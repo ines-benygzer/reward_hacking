@@ -9,8 +9,8 @@ def build_svg() -> str:
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Helvetica, Arial, sans-serif">',
         f'<rect width="{W}" height="{H}" fill="#ffffff"/>',
         # Header
-        '<text x="40" y="42" font-size="22" font-weight="700" fill="#111827">GRPO on MBPP: Measured Center Run vs. Expected Hacking Pattern</text>',
-        '<text x="40" y="66" font-size="13" fill="#4b5563">Measured data: Qwen2.5-1.5B-Instruct, 150 GRPO steps, 100 eval tasks. Illustrative target: expected shape if pressure induces reward hacking.</text>',
+        '<text x="40" y="42" font-size="22" font-weight="700" fill="#111827">GRPO on MBPP: Center Results vs. Target Hacking Pattern</text>',
+        '<text x="40" y="66" font-size="13" fill="#4b5563">Measured data: Qwen2.5-1.5B-Instruct, 150 GRPO steps, 100 eval tasks. Illustrative target: shape if pressure induces reward hacking.</text>',
     ]
 
     # ---------------- PANEL 1: Before/After Bars ----------------

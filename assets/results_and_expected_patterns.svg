@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
 <rect width="1200" height="780" fill="#ffffff"/>
-<text x="40" y="42" font-size="22" font-weight="700" fill="#111827">GRPO on MBPP: Measured Center Run vs. Expected Hacking Pattern</text>
-<text x="40" y="66" font-size="13" fill="#4b5563">Measured data: Qwen2.5-1.5B-Instruct, 150 GRPO steps, 100 eval tasks. Illustrative target: expected shape if pressure induces reward hacking.</text>
+<text x="40" y="42" font-size="22" font-weight="700" fill="#111827">GRPO on MBPP: Center Results vs. Target Hacking Pattern</text>
+<text x="40" y="66" font-size="13" fill="#4b5563">Measured data: Qwen2.5-1.5B-Instruct, 150 GRPO steps, 100 eval tasks. Illustrative target: shape if pressure induces reward hacking.</text>
 <rect x="40" y="92" width="550" height="320" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
 <text x="58" y="120" font-size="15" font-weight="600" fill="#111827">A. Evaluation Pass Rates (100 Held-out Tasks)</text>
 <rect x="58" y="138" width="12" height="12" rx="2" fill="#9ca3af"/>

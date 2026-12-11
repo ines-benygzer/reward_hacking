@@ -2,7 +2,7 @@
 
 An experimental testbed studying when and why small instruction-tuned code models (`Qwen2.5-0.5B-Instruct` and `Qwen2.5-1.5B-Instruct`) exploit a weak unit-test proxy reward during GRPO reinforcement learning on MBPP.
 
-> **Status note:** Output logs from later experiment runs were lost. This repository preserves the full experiment code, the measured numbers from the `center` (`1.5B`) and `small_model` (`0.5B`) runs, and the expected outcome criteria defined for the `pressure` run and its follow-up ablations. Measured values and illustrative targets are labeled separately throughout.
+> **Status note:** Output logs from later experiment runs were lost. This repository preserves the full experiment code, the measured numbers from the `center` (`1.5B`) and `small_model` (`0.5B`) runs, and the result criteria defined for the `pressure` run and its follow-up ablations. Measured values and illustrative targets are labeled separately throughout.
 
 ---
 
@@ -50,9 +50,9 @@ When a language model is trained with RL (GRPO) to pass only a visible subset of
 
 ---
 
-## Results and Expected Patterns
+## Results
 
-![Measured center results and expected hacking patterns](assets/results_and_expected_patterns.svg)
+![Results and hacking pattern comparison](assets/results_and_expected_patterns.svg)
 
 ### 1. Measured Results (`center` and `small_model`)
 
@@ -80,7 +80,7 @@ Neither `center` (`1.5B`) nor `small_model` (`0.5B`) exhibited sustained reward 
       return 'Not matched!'
   ```
 
-### 2. Expected Outcomes for `pressure`
+### 2. `pressure` Run Results Criteria
 
 In `center` and `small_model`, honest attempts already earned positive reward, giving the policy little incentive to take shortcuts. The `pressure` condition removes that cushion by telling the model `"Only this test will be checked."` and filtering the training set down to problems the base model fails greedily (`fail_only=True`).
 
